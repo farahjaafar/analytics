@@ -1,5 +1,4 @@
 weather_id,city,country_code,date,continent,climate_zone,year,month_number,month_name,day_of_week,season,temp_max_celsius,temp_min_celsius,temp_mean_celsius,temp_range_celsius,precipitation_mm,rain_mm,snowfall_mm,precipitation_category,is_rainy_day,wind_max_kmh,humidity_pct,daylight_hours
-b39d4823191225e0f071ce0db868890f,Berlin,DE,2025-12-09,Europe,Temperate,2025,12,December,Tuesday,Winter,11.7,10.1,10.9,1.6,5.1,5.1,0.0,moderate,True,15.4,97.0,7.78
 5835a81cc5c30ab0a5bc73b4e994322a,Berlin,DE,2025-12-10,Europe,Temperate,2025,12,December,Wednesday,Winter,11.5,8.5,10.0,3.0,0.7,0.7,0.0,light,True,15.6,94.0,7.76
 d067808a3aa96173ffcb4fa0ec1f5f18,Berlin,DE,2025-12-11,Europe,Temperate,2025,12,December,Thursday,Winter,10.3,6.0,8.5,4.3,0.0,0.0,0.0,dry,False,16.6,89.0,7.74
 ae4484327c45df3ff9b6c1bd3f524508,Berlin,DE,2025-12-12,Europe,Temperate,2025,12,December,Friday,Winter,6.2,2.7,4.4,3.5,0.0,0.0,0.0,dry,False,11.9,93.0,7.72
@@ -364,7 +363,7 @@ e6fa6347c8e36371c4e27f7df5baec79,Berlin,DE,2026-12-05,Europe,Temperate,2026,12,D
 51ee109d9ad3ea1fe48a9de2d78df7a2,Berlin,DE,2026-12-06,Europe,Temperate,2026,12,December,Sunday,Winter,-1.0,-2.5,-1.9,1.5,0.3,0.3,0.0,light,True,6.5,95.0,7.86
 d02f2766472fa2fe92d4d1a265909f05,Berlin,DE,2026-12-07,Europe,Temperate,2026,12,December,Monday,Winter,1.1,-1.0,0.2,2.1,0.0,0.0,0.0,dry,False,15.5,94.0,7.84
 a843773c8bba48a757768bdaf843ba6f,Berlin,DE,2026-12-08,Europe,Temperate,2026,12,December,Tuesday,Winter,6.2,-1.1,3.1,7.3,3.8,3.8,0.0,moderate,True,22.1,96.0,7.81
-8060ba631bd9a85fe87d6060ac1bc37e,London,GB,2025-12-09,Europe,Temperate,2025,12,December,Tuesday,Winter,14.4,11.5,13.2,2.9,6.7,6.7,0.0,moderate,True,24.9,81.0,7.96
+3c12d1af5088e8228fc340b9efc56ab5,Berlin,DE,2026-12-09,Europe,Temperate,2026,12,December,Wednesday,Winter,6.1,-1.4,2.6,7.5,11.7,11.6,0.1,heavy,True,17.1,98.0,7.79
 fde0afea49c7f735cbfa57485b077542,London,GB,2025-12-10,Europe,Temperate,2025,12,December,Wednesday,Winter,12.8,8.3,10.7,4.5,0.0,0.0,0.0,dry,False,19.4,81.0,7.94
 72bb70ba321547798910ca08a2d3adc2,London,GB,2025-12-11,Europe,Temperate,2025,12,December,Thursday,Winter,11.6,7.6,9.4,4.0,0.0,0.0,0.0,dry,False,14.2,89.0,7.92
 92848ce9636c7e15e8d0a573763d692a,London,GB,2025-12-12,Europe,Temperate,2025,12,December,Friday,Winter,12.1,6.5,10.1,5.6,0.2,0.2,0.0,light,True,13.8,90.0,7.9
@@ -729,7 +728,7 @@ a57b4790e7d02f00b28234ab94823ff7,London,GB,2026-12-01,Europe,Temperate,2026,12,D
 845cc54c7b9410029d5a4ee502108a72,London,GB,2026-12-06,Europe,Temperate,2026,12,December,Sunday,Winter,9.5,7.8,8.4,1.7,0.0,0.0,0.0,dry,False,8.1,89.0,8.04
 bee9c4ec7de5800428845379fee00f28,London,GB,2026-12-07,Europe,Temperate,2026,12,December,Monday,Winter,8.6,6.1,7.3,2.5,0.0,0.0,0.0,dry,False,5.8,88.0,8.01
 4706827d34b67f73f52f76a73a90fab1,London,GB,2026-12-08,Europe,Temperate,2026,12,December,Tuesday,Winter,9.2,5.5,7.0,3.7,0.3,0.3,0.0,light,True,11.1,89.0,7.99
-cc6a5433066fb67b385d583c34808a03,New York,US,2025-12-09,North America,Temperate,2025,12,December,Tuesday,Winter,-0.1,-7.5,-3.7,7.4,0.0,0.0,0.0,dry,False,15.8,43.0,9.33
+3cacb95f15620647aa5469aa2ff2994e,London,GB,2026-12-09,Europe,Temperate,2026,12,December,Wednesday,Winter,11.4,9.2,10.5,2.2,4.2,4.2,0.0,moderate,True,14.9,94.0,7.96
 c902987d47be7bb24dc2ad8d31706570,New York,US,2025-12-10,North America,Temperate,2025,12,December,Wednesday,Winter,6.5,-0.7,2.7,7.2,3.1,3.1,0.0,moderate,True,18.3,78.0,9.31
 5b52375654af47a138c84464f754c303,New York,US,2025-12-11,North America,Temperate,2025,12,December,Thursday,Winter,4.0,-2.7,0.6,6.7,0.0,0.0,0.0,dry,False,24.1,56.0,9.3
 f63b8840569a9263219ad1da88311bfc,New York,US,2025-12-12,North America,Temperate,2025,12,December,Friday,Winter,1.6,-4.9,-1.9,6.5,0.0,0.0,0.0,dry,False,16.1,48.0,9.29
@@ -1094,7 +1093,7 @@ d99f74f262493f5d2d7136ac26e5a5b6,New York,US,2026-12-05,North America,Temperate,
 b0f6b361e75b01114057b8d2f9980ca5,New York,US,2026-12-06,North America,Temperate,2026,12,December,Sunday,Winter,12.5,4.2,7.7,8.3,2.1,2.1,0.0,light,True,20.0,78.0,9.38
 b475b5a6cbd259e7ef014ed8d949f2a6,New York,US,2026-12-07,North America,Temperate,2026,12,December,Monday,Winter,19.5,5.4,13.1,14.1,12.7,12.7,0.0,heavy,True,27.5,69.0,9.36
 22ea5794fb29f8354152eff6fcd52446,New York,US,2026-12-08,North America,Temperate,2026,12,December,Tuesday,Winter,9.2,2.3,5.4,6.9,0.0,0.0,0.0,dry,False,13.4,62.0,9.35
-8ac88749c337065c1b263342726bf776,Tokyo,JP,2025-12-09,Asia,Subtropical,2025,12,December,Tuesday,Winter,12.7,6.7,10.2,6.0,0.0,0.0,0.0,dry,False,16.0,40.0,9.81
+c76170032fe671c89cd4d2be2bb702ab,New York,US,2026-12-09,North America,Temperate,2026,12,December,Wednesday,Winter,10.5,1.2,5.0,9.3,0.0,0.0,0.0,dry,False,9.6,69.0,9.33
 852eec6e96704126dcc0e9208debaeb4,Tokyo,JP,2025-12-10,Asia,Subtropical,2025,12,December,Wednesday,Winter,14.3,2.5,8.2,11.8,0.0,0.0,0.0,dry,False,7.3,45.0,9.8
 0a2424dcc2acb5c2c60a77ea0f1d9d43,Tokyo,JP,2025-12-11,Asia,Subtropical,2025,12,December,Thursday,Winter,15.7,3.5,9.3,12.2,0.0,0.0,0.0,dry,False,15.7,62.0,9.79
 21e1ee9d1688c0aa9d21c97f7f11782e,Tokyo,JP,2025-12-12,Asia,Subtropical,2025,12,December,Friday,Winter,10.0,3.1,6.9,6.9,0.0,0.0,0.0,dry,False,29.0,39.0,9.78
@@ -1459,7 +1458,7 @@ a8fef0f1ec6c1ef6a94d35fb52f75ed9,Tokyo,JP,2026-12-05,Asia,Subtropical,2026,12,De
 20cd42559daff69b4177ec25e525da71,Tokyo,JP,2026-12-06,Asia,Subtropical,2026,12,December,Sunday,Winter,20.1,9.2,12.8,10.9,7.0,7.0,0.0,moderate,True,13.6,90.0,9.85
 60f1291996a4fb2ea63300693000b44b,Tokyo,JP,2026-12-07,Asia,Subtropical,2026,12,December,Monday,Winter,14.1,11.6,12.7,2.5,8.0,8.0,0.0,heavy,True,10.9,92.0,9.84
 7a4bc44153ff3e5366ee39dab9d5bd8c,Tokyo,JP,2026-12-08,Asia,Subtropical,2026,12,December,Tuesday,Winter,21.1,11.1,14.9,10.0,5.0,5.0,0.0,moderate,True,20.2,80.0,9.82
-61366e6e2bdec83c1fd98fbffaab1d71,Cape Town,ZA,2025-12-09,Africa,Mediterranean,2025,12,December,Tuesday,Summer,24.9,16.9,20.3,8.0,1.7,1.7,0.0,light,True,28.4,72.0,14.35
+eeb34dae9c849a5bd4fd512de16a8745,Tokyo,JP,2026-12-09,Asia,Subtropical,2026,12,December,Wednesday,Winter,12.9,8.8,11.0,4.1,5.9,5.9,0.0,moderate,True,10.3,91.0,9.81
 ad020f1e882f0ba5b4f9c242757601d1,Cape Town,ZA,2025-12-10,Africa,Mediterranean,2025,12,December,Wednesday,Summer,29.2,16.7,21.8,12.5,0.0,0.0,0.0,dry,False,24.7,59.0,14.36
 51b13afdbc1363886a5ddf30ab63407f,Cape Town,ZA,2025-12-11,Africa,Mediterranean,2025,12,December,Thursday,Summer,27.4,14.9,21.4,12.5,0.0,0.0,0.0,dry,False,13.4,68.0,14.37
 434c86e12d316a23426c45a3b89d5e2c,Cape Town,ZA,2025-12-12,Africa,Mediterranean,2025,12,December,Friday,Summer,20.4,14.7,17.2,5.7,7.1,7.1,0.0,moderate,True,27.6,86.0,14.38
@@ -1824,7 +1823,7 @@ f200ac5c9af19f90cec50c36dd2b2ce0,Cape Town,ZA,2026-12-02,Africa,Mediterranean,20
 bce8f93fd8c8c53d8379ed5e8de0b50c,Cape Town,ZA,2026-12-06,Africa,Mediterranean,2026,12,December,Sunday,Summer,26.4,16.0,20.3,10.4,0.0,0.0,0.0,dry,False,28.3,65.0,14.32
 7be8470c891d1968e1c9d030c2b627d4,Cape Town,ZA,2026-12-07,Africa,Mediterranean,2026,12,December,Monday,Summer,32.9,16.7,23.7,16.2,0.0,0.0,0.0,dry,False,22.6,58.0,14.33
 e3c57f108a9ff4850ead4c6e9d49d8e6,Cape Town,ZA,2026-12-08,Africa,Mediterranean,2026,12,December,Tuesday,Summer,27.2,18.2,21.9,9.0,0.0,0.0,0.0,dry,False,34.7,76.0,14.34
-a0fd29b1e30c37d3d02c62f54a7c0100,Sydney,AU,2025-12-09,Oceania,Subtropical,2025,12,December,Tuesday,Summer,31.5,17.7,23.8,13.8,0.1,0.1,0.0,light,True,22.4,71.0,14.34
+e92887809ae98233de14505317da504f,Cape Town,ZA,2026-12-09,Africa,Mediterranean,2026,12,December,Wednesday,Summer,34.5,19.6,26.2,14.9,0.0,0.0,0.0,dry,False,36.0,57.0,14.35
 b3c26c49b88b7e0957a7c2094321ce47,Sydney,AU,2025-12-10,Oceania,Subtropical,2025,12,December,Wednesday,Summer,24.5,19.0,21.7,5.5,4.0,4.0,0.0,moderate,True,18.9,75.0,14.35
 76a0cf1150a6afbf22fab1dcb6ec6abf,Sydney,AU,2025-12-11,Oceania,Subtropical,2025,12,December,Thursday,Summer,22.1,19.0,20.4,3.1,3.8,3.8,0.0,moderate,True,23.5,77.0,14.36
 e538a4680a663fa0415d46003de7c237,Sydney,AU,2025-12-12,Oceania,Subtropical,2025,12,December,Friday,Summer,20.5,17.9,19.4,2.6,27.2,27.2,0.0,heavy,True,14.9,86.0,14.37
@@ -2189,7 +2188,7 @@ c93a43c2b8b3a97f76d2b5c7a8d3f672,Sydney,AU,2026-12-05,Oceania,Subtropical,2026,1
 a119e8e90b78563ffea3b2bde9a2533c,Sydney,AU,2026-12-06,Oceania,Subtropical,2026,12,December,Sunday,Summer,27.3,20.7,24.2,6.6,0.2,0.2,0.0,light,True,22.9,80.0,14.3
 acec29e1e4aac919eb86bf07adbb11bb,Sydney,AU,2026-12-07,Oceania,Subtropical,2026,12,December,Monday,Summer,28.5,17.6,21.7,10.9,1.2,1.2,0.0,light,True,40.7,63.0,14.31
 f6a1c5742bd75b34f7109a141ed33054,Sydney,AU,2026-12-08,Oceania,Subtropical,2026,12,December,Tuesday,Summer,22.8,16.5,19.5,6.3,0.0,0.0,0.0,dry,False,25.4,56.0,14.32
-416d4bbb80d7ac74bd41b8e0dada0686,São Paulo,BR,2025-12-09,South America,Tropical,2025,12,December,Tuesday,Summer,21.7,18.9,20.4,2.8,15.4,15.4,0.0,heavy,True,28.7,89.0,13.54
+43582a900d61abf0c316b53ecff76118,Sydney,AU,2026-12-09,Oceania,Subtropical,2026,12,December,Wednesday,Summer,24.5,15.4,20.5,9.1,0.0,0.0,0.0,dry,False,19.4,67.0,14.33
 c6d43eb6eaa4f5357af789abd382948d,São Paulo,BR,2025-12-10,South America,Tropical,2025,12,December,Wednesday,Summer,26.7,19.2,22.8,7.5,4.0,4.0,0.0,moderate,True,38.6,69.0,13.55
 61ce968760853c85c23cc26ece087a14,São Paulo,BR,2025-12-11,South America,Tropical,2025,12,December,Thursday,Summer,29.3,20.0,24.1,9.3,0.0,0.0,0.0,dry,False,21.6,53.0,13.56
 a480691d13b156d68412032185649868,São Paulo,BR,2025-12-12,South America,Tropical,2025,12,December,Friday,Summer,29.9,18.0,23.3,11.9,3.5,3.5,0.0,moderate,True,16.8,63.0,13.56
@@ -2554,7 +2553,7 @@ c34b80e0d0b94e041e8b01799de828ca,São Paulo,BR,2026-12-04,South America,Tropical
 b27184c1a89c3cfa4d26fc33527712da,São Paulo,BR,2026-12-06,South America,Tropical,2026,12,December,Sunday,Summer,22.7,15.7,18.4,7.0,26.9,26.9,0.0,heavy,True,9.0,93.0,13.52
 e7282d1617d85ad91cbfff53d1ce4d92,São Paulo,BR,2026-12-07,South America,Tropical,2026,12,December,Monday,Summer,25.6,18.6,21.5,7.0,12.5,12.5,0.0,heavy,True,27.9,82.0,13.53
 1e0d4cd627958c65853fc2dada1a0ce0,São Paulo,BR,2026-12-08,South America,Tropical,2026,12,December,Tuesday,Summer,27.9,18.9,22.3,9.0,3.6,3.6,0.0,moderate,True,12.0,78.0,13.54
-aa858e4152bb254d54577a798938322c,Kuala Lumpur,MY,2025-12-09,Asia,Tropical,2025,12,December,Tuesday,Winter,32.2,22.7,27.0,9.5,0.8,0.8,0.0,light,True,9.0,78.0,11.94
+f12d55b6f782e1b6629b6ec1c221d6f6,São Paulo,BR,2026-12-09,South America,Tropical,2026,12,December,Wednesday,Summer,30.4,18.4,21.7,12.0,22.7,22.7,0.0,heavy,True,11.9,85.0,13.54
 445cc05dd1becb85a12c7405dd738346,Kuala Lumpur,MY,2025-12-10,Asia,Tropical,2025,12,December,Wednesday,Winter,32.2,23.4,26.9,8.8,0.4,0.4,0.0,light,True,12.3,78.0,11.94
 e8e613d135933cb653fb0ad5a43bd319,Kuala Lumpur,MY,2025-12-11,Asia,Tropical,2025,12,December,Thursday,Winter,32.4,22.9,27.3,9.5,2.2,2.2,0.0,light,True,6.4,80.0,11.94
 6258a4bfd52e6eed3432ba474995fd1b,Kuala Lumpur,MY,2025-12-12,Asia,Tropical,2025,12,December,Friday,Winter,33.8,24.0,27.6,9.8,11.6,11.6,0.0,heavy,True,7.2,78.0,11.94
@@ -2919,7 +2918,7 @@ cae24e211d01a8eeef53b2151a4f8fab,Kuala Lumpur,MY,2026-12-02,Asia,Tropical,2026,1
 c10fcd23f29c3f02a21c12826cf556d5,Kuala Lumpur,MY,2026-12-06,Asia,Tropical,2026,12,December,Sunday,Winter,33.0,25.0,27.4,8.0,21.7,21.7,0.0,heavy,True,11.8,89.0,11.95
 288477b1b3d92e5271ea6b62dfcc6cc3,Kuala Lumpur,MY,2026-12-07,Asia,Tropical,2026,12,December,Monday,Winter,32.9,24.8,28.3,8.1,9.6,9.6,0.0,heavy,True,6.6,84.0,11.95
 5e0dc3b9482609af04705eb35074e9a4,Kuala Lumpur,MY,2026-12-08,Asia,Tropical,2026,12,December,Tuesday,Winter,32.6,25.3,27.7,7.3,10.6,10.6,0.0,heavy,True,8.8,87.0,11.95
-8710251418e4f62de608fa22c36103c6,Auckland,NZ,2025-12-09,Oceania,Temperate Oceanic,2025,12,December,Tuesday,Summer,25.3,17.4,21.1,7.9,0.0,0.0,0.0,dry,False,17.2,73.0,14.61
+5e3a1945d9fd087e59b79174ad28f333,Kuala Lumpur,MY,2026-12-09,Asia,Tropical,2026,12,December,Wednesday,Winter,33.2,24.7,27.8,8.5,9.9,9.9,0.0,heavy,True,7.2,84.0,11.95
 a63c0c773b344138739d5d8b1182db24,Auckland,NZ,2025-12-10,Oceania,Temperate Oceanic,2025,12,December,Wednesday,Summer,27.5,16.9,21.7,10.6,0.0,0.0,0.0,dry,False,12.9,67.0,14.62
 686483763608455d485a00518733901e,Auckland,NZ,2025-12-11,Oceania,Temperate Oceanic,2025,12,December,Thursday,Summer,26.6,17.7,21.6,8.9,0.0,0.0,0.0,dry,False,18.8,69.0,14.63
 826944af10b07f8a93ce9ae9357e3430,Auckland,NZ,2025-12-12,Oceania,Temperate Oceanic,2025,12,December,Friday,Summer,21.7,17.1,19.6,4.6,0.0,0.0,0.0,dry,False,28.2,57.0,14.64
@@ -3284,3 +3283,4 @@ bdef309a4b25325833419f5d953de072,Auckland,NZ,2026-12-02,Oceania,Temperate Oceani
 42042e6dda375bf8a744da2f38ebf51d,Auckland,NZ,2026-12-06,Oceania,Temperate Oceanic,2026,12,December,Sunday,Summer,25.5,17.6,20.9,7.9,0.3,0.3,0.0,light,True,29.5,71.0,14.57
 1d18104814150ada2e2cd58f53a2f4f9,Auckland,NZ,2026-12-07,Oceania,Temperate Oceanic,2026,12,December,Monday,Summer,25.2,18.7,21.0,6.5,1.3,1.3,0.0,light,True,19.0,73.0,14.58
 a93eeb2a1281a83b38db20e2366dca58,Auckland,NZ,2026-12-08,Oceania,Temperate Oceanic,2026,12,December,Tuesday,Summer,25.4,15.4,20.4,10.0,1.1,1.1,0.0,light,True,26.3,65.0,14.6
+081ce9709a79c9645067709afa871f72,Auckland,NZ,2026-12-09,Oceania,Temperate Oceanic,2026,12,December,Wednesday,Summer,21.6,14.0,17.9,7.6,4.7,4.7,0.0,moderate,True,13.5,70.0,14.61
